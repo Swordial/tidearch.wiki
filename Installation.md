@@ -4,8 +4,6 @@
 
 ### 1.1 iwctl
 
-NOTE: if you have ethernet, skip to the next section on formatting disks.
-
 open the iwd tool:
 
     $ iwctl
@@ -36,7 +34,7 @@ enter the wifi network password.
 
 exit the iwd tool with `ctrl + d`.
 
-## 2 formatting disks
+## 2 format disks
 
 ### 2.1 wipe disk
 
@@ -81,3 +79,5 @@ navigate to [new] and use remaining disk space with 'return' for partition size.
 navigate to [write] to write changes to disk.
 
 navigate to [quit] to exit the 'cfdisk' utility.
+
+## 3 format 
