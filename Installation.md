@@ -18,7 +18,7 @@ List all wifi devices:
 
 Scan for wifi networks:
 
-    [iwd]# station <i>name</i> scan
+    [iwd]# station ***name*** scan
 
 List all available networks:
 
@@ -30,4 +30,4 @@ Connect to a wifi network:
 
 Enter the wifi network password.
 
-Exit the iwd tool with 'Ctrl + D'.
+Exit the iwd tool with `Ctrl + D`.
