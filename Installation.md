@@ -4,30 +4,32 @@
 
 ### 1.1 iwctl
 
-NOTE: If you have ethernet, skip to the next section.
+NOTE: if you have ethernet, skip to the next section.
 
-Open the iwd tool with:
+open the iwd tool with:
 
     $ iwctl
 
 ### 1.2 connect to network
 
-List all wifi devices:
+list all wifi devices (i.e. _wlan0_):
 
     [iwd]# device list
 
-Scan for wifi networks:
+scan for wifi networks:
 
-    [iwd]# station ***name*** scan
+    [iwd]# station name scan
 
-List all available networks:
+list all available networks:
 
-    [iwd]# station _name_ get-networks
+    [iwd]# station name get-networks
 
-Connect to a wifi network:
+connect to a wifi network:
 
-    [iwd]# station _name_ connect _network_
+    [iwd]# station name connect network
 
-Enter the wifi network password.
+enter the wifi network password.
 
-Exit the iwd tool with `Ctrl + D`.
+exit the iwd tool with `ctrl + d`.
+
+## 2 formatting disks
