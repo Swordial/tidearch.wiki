@@ -18,7 +18,7 @@ List all wifi devices:
 
 Scan for wifi networks:
 
-    [iwd]# station _name_ scan
+    [iwd]# station <i>name</i> scan
 
 List all available networks:
 
