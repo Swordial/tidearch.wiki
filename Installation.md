@@ -120,4 +120,30 @@ enable the swapspace:
 
     # swapon /dev/swap_partition
 
-## 5 
+## 5 pacstrap
+
+### 5.1 install archlinux system
+
+install linux kernel, firmware, and text editor:
+
+    # pacstrap -K /mnt base base-devel linux linux-firmware sof-firmware grub efibootmgr networkmanager nano
+
+## 6 configure system
+
+### 6.1 genfstab
+
+write genfstab to `/mnt/etc/fstab`:
+
+    # genfstab -U /mnt >> /mnt/etc/fstab
+
+### 6.2 chroot
+
+change root into `/mnt`:
+
+    # arch-chroot /mnt
+
+### 6.3 time
+
+set the timezone:
+
+    # ln -sf /usr/share/
