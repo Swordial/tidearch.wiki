@@ -6,7 +6,7 @@
 
 open the iwd tool:
 
-    $ iwctl
+    # iwctl
 
 ### 1.2 list devices
 
@@ -34,17 +34,17 @@ enter the wifi network password.
 
 exit the iwd tool with `ctrl + d`.
 
-## 2 format disks
+## 2 partition disk
 
 ### 2.1 wipe disk
 
 list available drives (i.e. _sda_):
 
-    $ lsblk
+    # lsblk
 
-open the 'cfdisk' tool with the drive that you will boot archlinux on:
+open the `cfdisk` tool with the drive that you will boot archlinux on:
 
-    $ cfdisk /dev/drive
+    # cfdisk /dev/drive
 
 navigate to [delete] for each existing partition.
 
@@ -52,13 +52,13 @@ navigate to [delete] for each existing partition.
 
 navigate to [write] to write changes to disk.
 
-navigate to [quit] to exit the 'cfdisk' utility.
+navigate to [quit] to exit the `cfdisk` utility.
 
 ### 2.3 efi system partition
 
-open the 'cfdisk' tool with the same drive as the previous step:
+open the `cfdisk` tool with the same drive as the previous step:
 
-    $ cfdisk /dev/drive
+    # cfdisk /dev/drive
 
 navigate to [new] and enter 1G for partition size.
 
@@ -72,7 +72,7 @@ navigate to [type] and select linux swap.
 
 ### 2.5 root partition
 
-navigate to [new] and use remaining disk space with 'return' for partition size.
+navigate to [new] and use remaining disk space with `return` for partition size.
 
 ### 2.6 write changes
 
@@ -80,4 +80,44 @@ navigate to [write] to write changes to disk.
 
 navigate to [quit] to exit the 'cfdisk' utility.
 
-## 3 format 
+## 3 format partitions
+
+### 3.1 root partition
+
+create an `ext4` filesystem on the root partition:
+
+    # mkfs.ext4 /dev/root_partition
+
+### 3.2 swap partition
+
+initialize the swapspace on the swap partition:
+
+    # mkswap /dev/swap_partition
+
+### 3.3 efi system partition
+
+create an 'fat32' filesystem on the efi system partition:
+
+    # mkfs.fat -F 32 /dev/efi_system_partition
+
+## 4 mount filesystems
+
+### 4.1 root partition
+
+mount the root partition to `/mnt`:
+
+    # mount /dev/root_partition /mnt
+
+### 4.2 efi system partition
+
+mount the efi system partition to `/mnt/boot/efi`:
+
+    # mount --mkdir /dev/efi_system_partition /mnt/boot/efi
+
+### 4.3 swap partition
+
+enable the swapspace:
+
+    # swapon /dev/swap_partition
+
+## 5 
