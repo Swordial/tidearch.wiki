@@ -78,7 +78,7 @@ navigate to `[new]` and use remaining disk space with `return` for partition siz
 
 navigate to `[write]` to write changes to disk.
 
-navigate to `[quit]` to exit the 'cfdisk' utility.
+navigate to `[quit]` to exit the `cfdisk` utility.
 
 ## 3 format partitions
 
