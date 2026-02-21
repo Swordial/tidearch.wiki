@@ -134,7 +134,7 @@ enable the swapspace:
 
 install linux kernel, firmware, and text editor:
 
-    # pacstrap -K /mnt base base-devel linux linux-firmware sof-firmware grub efibootmgr networkmanager ly nano
+    # pacstrap -K /mnt base base-devel linux linux-firmware sof-firmware grub efibootmgr networkmanager ly git nano
 
 ## 6 configure system
 
