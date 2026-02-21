@@ -120,9 +120,9 @@ enable the swapspace:
 
     # swapon /dev/swap_partition
 
-## 5 pacstrap
+## 5 build system
 
-### 5.1 install archlinux system
+### 5.1 install archlinux
 
 install linux kernel, firmware, and text editor:
 
@@ -210,13 +210,13 @@ edit the `/etc/sudoers` file to add wheel group:
 
 uncomment line with `%wheel ALL=(ALL:ALL) ALL`.
 
-### 8.5 test sudo permissions
+### 8.5 test permissions
 
 substitute user in for root:
 
     # su user
 
-update archlinux packages to test sudo permissions:
+update archlinux packages:
 
     # sudo pacman -Syu
 
