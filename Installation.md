@@ -46,7 +46,7 @@ stop the command with `ctrl + c`.
 
 ### 2.1 wipe disk
 
-list available drives (i.e. _sda_):
+list all available drives (i.e. _sda_):
 
     # lsblk
 
@@ -152,7 +152,7 @@ change root into `/mnt`:
 
 ### 6.3 time
 
-list available timezones:
+list all available timezones:
 
     # timedatectl list-timezones
 
