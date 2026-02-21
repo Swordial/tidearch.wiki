@@ -46,13 +46,13 @@ open the `cfdisk` tool with the drive that you will boot archlinux on:
 
     # cfdisk /dev/drive
 
-navigate to [delete] for each existing partition.
+navigate to `[delete]` for each existing partition.
 
 ### 2.2 write changes
 
-navigate to [write] to write changes to disk.
+navigate to `[write]` to write changes to disk.
 
-navigate to [quit] to exit the `cfdisk` utility.
+navigate to `[quit]` to exit the `cfdisk` utility.
 
 ### 2.3 efi system partition
 
@@ -60,25 +60,25 @@ open the `cfdisk` tool with the same drive as the previous step:
 
     # cfdisk /dev/drive
 
-navigate to [new] and enter 1G for partition size.
+navigate to `[new]` and enter 1G for partition size.
 
-navigate to [type] and select efi system.
+navigate to `[type]` and select efi system.
 
 ### 2.4 swap partition
 
-navigate to [new] and enter 4G for partition size.
+navigate to `[new]` and enter 4G for partition size.
 
-navigate to [type] and select linux swap.
+navigate to `[type]` and select linux swap.
 
 ### 2.5 root partition
 
-navigate to [new] and use remaining disk space with `return` for partition size.
+navigate to `[new]` and use remaining disk space with `return` for partition size.
 
 ### 2.6 write changes
 
-navigate to [write] to write changes to disk.
+navigate to `[write]` to write changes to disk.
 
-navigate to [quit] to exit the 'cfdisk' utility.
+navigate to `[quit]` to exit the 'cfdisk' utility.
 
 ## 3 format partitions
 
