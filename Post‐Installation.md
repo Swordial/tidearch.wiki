@@ -34,9 +34,7 @@ stop the command with `ctrl + c`.
 
 install extra packages with the `pacman` tool:
 
-```
-# sudo pacman -S shell terminal application-launcher clipboard-manager color-picker email-client fetch-tool file-manager gamma-tool graphics-driver keyboard-tester notification-daemon output-configuration-tool power-menu screen-lock-tool screen-mirror screen-recording-tool screen-sharing-tool screenshot-tool wallpaper-manager web-browser widget-bar
-```
+    # sudo pacman -S package
 
 ### 2.2 install yay
 
@@ -44,7 +42,7 @@ clone into `yay` repository:
 
     # git clone https://aur.archlinux.org/yay.git
 
-change directory into `yay` folder:
+change directory into `yay`:
 
     # cd yay
 
@@ -60,13 +58,11 @@ change directory into root:
 
 install extra packages with the `yay` tool from aur:
 
-```
-# yay -S package
-```
+    # yay -S package
 
 ## 3 change shell
 
-### chsh
+### 3.1 chsh
 
 list all available shells:
 
@@ -76,4 +72,72 @@ change shell with `chsh` (i.e. _fish_):
 
     # chsh -s /bin/shell
 
-## file management
+## 4 text editor
+
+### 4.1 configuration
+
+start configuration process:
+
+    # text-editor
+
+exit the text editor with `ctrl + q`.
+
+### 4.2 set default editor
+
+change default text editor:
+
+    # export EDITOR=text-editor
+
+change default visual editor:
+
+    # export VISUAL=text-editor
+
+## 5 file management
+
+### 5.1 default directories
+
+generate directories under home directory:
+
+    # xdg-user-dirs-update
+
+### 5.2 compositor configuration
+
+create configuration directory for window manager:
+
+    # mkdir -p ~/.config/compositor
+
+copy default configuration:
+
+    # cp /etc/compositor/configuration_file ~/.config/compositor/configuration_file
+
+edit configuration file:
+
+    # text-editor ~/.config/compositor/configuration_file
+
+### 5.3 font configuration
+
+create configuration directory for font:
+
+    # mkdir -p ~/.config/fontconfig
+
+edit configuration file:
+
+    # text-editor ~/.config/fontconfig/fonts.conf
+
+create font info cache:
+
+    # fc-cache -fv
+
+### 5.4 remove packages
+
+remove unnecessary packages:
+
+    # sudo pacman -Rns xdg-user-dirs nano
+
+## 6 final steps
+
+### 6.1 reboot
+
+reboot the device:
+
+    # sudo reboot
