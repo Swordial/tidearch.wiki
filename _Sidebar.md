@@ -1,3 +1,3 @@
 - [Installation](Installation)
-- [Post-Installation](Post-Installation)
+- [Post-Installation](Post%E2%80%90Installation)
 - [Configuration](Configuration)
