@@ -40,6 +40,8 @@ ping a website to test the wifi network:
 
     # ping ping.archlinux.org
 
+stop the command with `ctrl + c`.
+
 ## 2 partition disk
 
 ### 2.1 wipe disk
