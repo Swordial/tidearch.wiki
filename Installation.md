@@ -34,6 +34,12 @@ enter the wifi network password.
 
 exit the `iwd` tool with `ctrl + d`.
 
+### 1.4 test wifi network
+
+ping a website to test the wifi network:
+
+    # ping ping.archlinux.org
+
 ## 2 partition disk
 
 ### 2.1 wipe disk
