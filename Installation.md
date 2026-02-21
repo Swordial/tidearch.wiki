@@ -228,9 +228,7 @@ update archlinux packages:
 
     # sudo pacman -Syu
 
-exit the substitute user:
-
-    # exit
+exit the substitute user with `ctrl + d`.
 
 ## 9 startup services
 
