@@ -96,7 +96,7 @@ initialize the swapspace on the swap partition:
 
 ### 3.3 efi system partition
 
-create an 'fat32' filesystem on the efi system partition:
+create an `fat32` filesystem on the efi system partition:
 
     # mkfs.fat -F 32 /dev/efi_system_partition
 
@@ -126,7 +126,7 @@ enable the swapspace:
 
 install linux kernel, firmware, and text editor:
 
-    # pacstrap -K /mnt base base-devel linux linux-firmware sof-firmware grub efibootmgr networkmanager nano
+    # pacstrap -K /mnt base base-devel linux linux-firmware sof-firmware grub efibootmgr networkmanager ly nano
 
 ## 6 configure system
 
@@ -144,6 +144,127 @@ change root into `/mnt`:
 
 ### 6.3 time
 
+list available timezones:
+
+    # timedatectl list-timezones
+
 set the timezone:
 
-    # ln -sf /usr/share/
+    # ln -sf /usr/share/zoneinfo/Area/Location /etc/localtime
+
+syncronize system clock:
+
+    # hwclock --systohc
+
+## 7 localization
+
+### 7.1 edit system locale
+
+edit the `/etc/locale.gen` file to set your locale:
+
+    # nano /etc/locale.gen
+
+uncomment line with your locale (i.e. _en_US.UTF-8_).
+
+generate system locale:
+
+    # locale-gen
+
+### 7.2 configure locale
+
+edit the `/etc/locale.conf` file:
+
+    # echo 'LANG=locale' >> /etc/locale.conf
+
+### 7.3 configure console keyboard layout
+
+edit the `/etc/vconsole.conf` file:
+
+    # echo 'KEYMAP=keymap' >> /etc/vconsole.conf
+
+## 8 profile
+
+### 8.1 hostname
+
+edit the `/etc/hostname` file:
+
+    # echo 'hostname' >> /etc/hostname
+
+### 8.2 root password
+
+set a root password:
+
+    # passwd
+
+### 8.3 user
+
+add a user:
+
+    # useradd -m -G wheel -s /bin/bash user
+
+### 8.4 sudo permissions
+
+edit the `/etc/sudoers` file to add wheel group:
+
+    # EDITOR=nano visudo
+
+uncomment line with `%wheel ALL=(ALL:ALL) ALL`.
+
+### 8.5 test sudo permissions
+
+substitute user in for root:
+
+    # su user
+
+update archlinux packages to test sudo permissions:
+
+    # sudo pacman -Syu
+
+exit the substitute user:
+
+    # exit
+
+## 9 startup services
+
+### 9.1 enable services
+
+enable network manager:
+
+    # systemctl enable NetworkManager
+
+enable ly display manager:
+
+    # systemctl enable ly@tty2.service
+
+## 10 grub
+
+### 10.1 install grub
+
+install grub bootloader onto drive:
+
+    # grub-install /dev/drive
+
+### 10.2 configure grub
+
+create the `/boot/grub/grub.cfg` file:
+
+    # grub-mkconfig -o /boot/grub/grub.cfg
+
+## 11 final steps
+
+### 11.1 exit
+
+exit the `/mnt` root with `ctrl + d`.
+
+### 11.2 unmount partitions
+
+unmount all partitions:
+
+    # umount -R /mnt
+
+### 11.3 reboot
+
+reboot the device:
+
+    # reboot
+
