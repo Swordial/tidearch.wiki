@@ -4,7 +4,7 @@
 
 ### 1.1 iwctl
 
-open the iwd tool:
+open the `iwd` tool:
 
     # iwctl
 
@@ -32,7 +32,7 @@ enter the wifi network password.
 
 ### 1.3 exit 
 
-exit the iwd tool with `ctrl + d`.
+exit the `iwd` tool with `ctrl + d`.
 
 ## 2 partition disk
 
