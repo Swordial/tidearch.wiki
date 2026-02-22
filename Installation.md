@@ -210,7 +210,13 @@ add a user:
 
     # useradd -m -G wheel -s /bin/bash user
 
-### 8.4 sudo permissions
+### 8.4 user password
+
+set a user password:
+
+    # passwd user
+
+### 8.5 sudo permissions
 
 edit the `/etc/sudoers` file to add wheel group:
 
@@ -218,7 +224,7 @@ edit the `/etc/sudoers` file to add wheel group:
 
 uncomment line with `%wheel ALL=(ALL:ALL) ALL`.
 
-### 8.5 test permissions
+### 8.6 test permissions
 
 substitute user in for root:
 
