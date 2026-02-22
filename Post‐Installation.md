@@ -72,17 +72,21 @@ change shell with `chsh` (i.e. _fish_):
 
     # chsh -s /bin/shell
 
-## 4 text editor
+## 4 file configuration
 
-### 4.1 configuration
+### 4.1 default directories
+
+generate directories under home directory:
+
+    # xdg-user-dirs-update
+
+### 4.2 text editor
 
 start configuration process:
 
     # text-editor
 
 exit the text editor with `ctrl + q`.
-
-### 4.2 set default editor
 
 change default text editor:
 
@@ -92,15 +96,7 @@ change default visual editor:
 
     # export VISUAL=text-editor
 
-## 5 file management
-
-### 5.1 default directories
-
-generate directories under home directory:
-
-    # xdg-user-dirs-update
-
-### 5.2 compositor configuration
+### 4.3 compositor configuration
 
 create configuration directory for window manager:
 
@@ -114,7 +110,7 @@ edit configuration file:
 
     # text-editor ~/.config/compositor/configuration_file
 
-### 5.3 font configuration
+### 4.4 font configuration
 
 create configuration directory for font:
 
@@ -128,15 +124,13 @@ create font info cache:
 
     # fc-cache -fv
 
-### 5.4 remove packages
+### 4.5 remove packages
 
 remove unnecessary packages:
 
     # sudo pacman -Rns xdg-user-dirs nano
 
-## 6 final steps
-
-### 6.1 reboot
+### 4.6 reboot
 
 reboot the device:
 
