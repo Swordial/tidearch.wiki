@@ -6,7 +6,7 @@
 
 open the `nmtui` application:
 
-    # nmtui
+    nmtui
 
 ### 1.2 connect to wifi network
 
@@ -24,7 +24,7 @@ navigate to `quit` to exit the `nmtui` application.
 
 ping a website to test the wifi network:
 
-    # ping ping.archlinux.org
+    ping ping.archlinux.org
 
 stop the command with `ctrl + c`.
 
@@ -34,31 +34,31 @@ stop the command with `ctrl + c`.
 
 install extra packages with the `pacman` tool:
 
-    # sudo pacman -S package
+    sudo pacman -S package
 
 ### 2.2 install yay
 
 clone into `yay` repository:
 
-    # git clone https://aur.archlinux.org/yay.git
+    git clone https://aur.archlinux.org/yay.git
 
 change directory into `yay`:
 
-    # cd yay
+    cd yay
 
 make `yay` package:
 
-    # makepkg -si
+    makepkg -si
 
 change directory into root:
 
-    # cd
+    cd
 
 ### 2.3 aur packages
 
 install extra packages with the `yay` tool from aur:
 
-    # yay -S package
+    yay -S package
 
 ## 3 change shell
 
@@ -66,72 +66,72 @@ install extra packages with the `yay` tool from aur:
 
 list all available shells:
 
-    # chsh -l
+    chsh -l
 
 change shell with `chsh` (i.e. _fish_):
 
-    # chsh -s /bin/shell
+    chsh -s /bin/shell
 
-## 4 file configuration
+## 4 configuration files
 
 ### 4.1 default directories
 
 generate directories under home directory:
 
-    # xdg-user-dirs-update
+    xdg-user-dirs-update
 
 ### 4.2 text editor
 
 start configuration process:
 
-    # text-editor
+    text-editor
 
 exit the text editor with `ctrl + q`.
 
 change default text editor:
 
-    # export EDITOR=text-editor
+    export EDITOR=text-editor
 
 change default visual editor:
 
-    # export VISUAL=text-editor
+    export VISUAL=text-editor
 
 ### 4.3 compositor configuration
 
 create configuration directory for window manager:
 
-    # mkdir -p ~/.config/compositor
+    mkdir -p ~/.config/compositor
 
 copy default configuration:
 
-    # cp /etc/compositor/configuration_file ~/.config/compositor/configuration_file
+    cp /etc/compositor/configuration_file ~/.config/compositor/configuration_file
 
 edit configuration file:
 
-    # text-editor ~/.config/compositor/configuration_file
+    text-editor ~/.config/compositor/configuration_file
 
 ### 4.4 font configuration
 
 create configuration directory for font:
 
-    # mkdir -p ~/.config/fontconfig
+    mkdir -p ~/.config/fontconfig
 
 edit configuration file:
 
-    # text-editor ~/.config/fontconfig/fonts.conf
+    text-editor ~/.config/fontconfig/fonts.conf
 
 create font info cache:
 
-    # fc-cache -fv
+    fc-cache -fv
 
 ### 4.5 remove packages
 
 remove unnecessary packages:
 
-    # sudo pacman -Rns xdg-user-dirs nano
+    sudo pacman -Rns package
 
 ### 4.6 reboot
 
 reboot the device:
 
-    # sudo reboot
+    sudo reboot
