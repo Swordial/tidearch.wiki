@@ -1,1 +1,1 @@
-# TideArch Configuration
+# configuration
