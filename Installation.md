@@ -1,4 +1,4 @@
-# TideArch Installation
+# installation
 
 ## 1 wifi
 
