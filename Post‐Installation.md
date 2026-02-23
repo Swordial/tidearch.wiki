@@ -1,4 +1,4 @@
-# TideArch Post-Installation
+# post-installation
 
 ## 1 wifi
 
