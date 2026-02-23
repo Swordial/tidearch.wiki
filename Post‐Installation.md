@@ -1,5 +1,3 @@
-# post-installation
-
 ## 1 wifi
 
 ### 1.1 nmtui
