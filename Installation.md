@@ -6,27 +6,27 @@
 
 open the `iwd` tool:
 
-    # iwctl
+    iwctl
 
 ### 1.2 list devices
 
 list all wifi devices (i.e. _wlan0_):
 
-    [iwd]# device list
+    device list
 
 ### 1.3 connect to wifi network
 
 scan for wifi networks:
 
-    [iwd]# station name scan
+    station name scan
 
 list all available networks:
 
-    [iwd]# station name get-networks
+    station name get-networks
 
 connect to a wifi network:
 
-    [iwd]# station name connect network
+    station name connect network
 
 enter the wifi network password.
 
@@ -38,7 +38,7 @@ exit the `iwd` tool with `ctrl + d`.
 
 ping a website to test the wifi network:
 
-    # ping ping.archlinux.org
+    ping ping.archlinux.org
 
 stop the command with `ctrl + c`.
 
@@ -48,11 +48,11 @@ stop the command with `ctrl + c`.
 
 list all available drives (i.e. _sda_):
 
-    # lsblk
+    lsblk
 
 open the `cfdisk` tool with the drive that you will boot archlinux on:
 
-    # cfdisk /dev/drive
+    cfdisk /dev/drive
 
 navigate to `[delete]` for each existing partition.
 
@@ -66,7 +66,7 @@ navigate to `[quit]` to exit the `cfdisk` utility.
 
 open the `cfdisk` tool with the same drive as the previous step:
 
-    # cfdisk /dev/drive
+    cfdisk /dev/drive
 
 navigate to `[new]` and enter 1G for partition size.
 
@@ -94,19 +94,19 @@ navigate to `[quit]` to exit the `cfdisk` utility.
 
 create an `ext4` filesystem on the root partition:
 
-    # mkfs.ext4 /dev/root_partition
+    mkfs.ext4 /dev/root_partition
 
 ### 3.2 swap partition
 
 initialize the swapspace on the swap partition:
 
-    # mkswap /dev/swap_partition
+    mkswap /dev/swap_partition
 
 ### 3.3 efi system partition
 
 create an `fat32` filesystem on the efi system partition:
 
-    # mkfs.fat -F 32 /dev/efi_system_partition
+    mkfs.fat -F 32 /dev/efi_system_partition
 
 ## 4 mount filesystems
 
@@ -114,19 +114,19 @@ create an `fat32` filesystem on the efi system partition:
 
 mount the root partition to `/mnt`:
 
-    # mount /dev/root_partition /mnt
+    mount /dev/root_partition /mnt
 
 ### 4.2 efi system partition
 
 mount the efi system partition to `/mnt/boot/efi`:
 
-    # mount --mkdir /dev/efi_system_partition /mnt/boot/efi
+    mount --mkdir /dev/efi_system_partition /mnt/boot/efi
 
 ### 4.3 swap partition
 
 enable the swapspace:
 
-    # swapon /dev/swap_partition
+    swapon /dev/swap_partition
 
 ## 5 build system
 
@@ -134,7 +134,7 @@ enable the swapspace:
 
 install linux kernel, firmware, and text editor:
 
-    # pacstrap -K /mnt base base-devel linux linux-firmware sof-firmware grub efibootmgr networkmanager ly git nano
+    pacstrap -K /mnt base base-devel linux linux-firmware sof-firmware grub efibootmgr networkmanager ly git nano
 
 ## 6 configure system
 
@@ -142,27 +142,27 @@ install linux kernel, firmware, and text editor:
 
 write genfstab to `/mnt/etc/fstab`:
 
-    # genfstab -U /mnt >> /mnt/etc/fstab
+    genfstab -U /mnt >> /mnt/etc/fstab
 
 ### 6.2 chroot
 
 change root into `/mnt`:
 
-    # arch-chroot /mnt
+    arch-chroot /mnt
 
 ### 6.3 time
 
 list all available timezones:
 
-    # timedatectl list-timezones
+    timedatectl list-timezones
 
 set the timezone:
 
-    # ln -sf /usr/share/zoneinfo/Area/Location /etc/localtime
+    ln -sf /usr/share/zoneinfo/Area/Location /etc/localtime
 
 syncronize system clock:
 
-    # hwclock --systohc
+    hwclock --systohc
 
 ## 7 localization
 
@@ -170,25 +170,25 @@ syncronize system clock:
 
 edit the `/etc/locale.gen` file to set your locale:
 
-    # nano /etc/locale.gen
+    nano /etc/locale.gen
 
 uncomment line with your locale (i.e. _en_US.UTF-8_).
 
 generate system locale:
 
-    # locale-gen
+    locale-gen
 
 ### 7.2 configure locale
 
 edit the `/etc/locale.conf` file:
 
-    # echo 'LANG=locale' >> /etc/locale.conf
+    echo 'LANG=locale' >> /etc/locale.conf
 
 ### 7.3 configure console keyboard layout
 
 edit the `/etc/vconsole.conf` file:
 
-    # echo 'KEYMAP=keymap' >> /etc/vconsole.conf
+    echo 'KEYMAP=keymap' >> /etc/vconsole.conf
 
 ## 8 profile
 
@@ -196,31 +196,31 @@ edit the `/etc/vconsole.conf` file:
 
 edit the `/etc/hostname` file:
 
-    # echo 'hostname' >> /etc/hostname
+    echo 'hostname' >> /etc/hostname
 
 ### 8.2 root password
 
 set a root password:
 
-    # passwd
+    passwd
 
 ### 8.3 user
 
 add a user:
 
-    # useradd -m -G wheel -s /bin/bash user
+    useradd -m -G wheel -s /bin/bash user
 
 ### 8.4 user password
 
 set a user password:
 
-    # passwd user
+    passwd user
 
 ### 8.5 sudo permissions
 
 edit the `/etc/sudoers` file to add wheel group:
 
-    # EDITOR=nano visudo
+    EDITOR=nano visudo
 
 uncomment line with `%wheel ALL=(ALL:ALL) ALL`.
 
@@ -228,11 +228,11 @@ uncomment line with `%wheel ALL=(ALL:ALL) ALL`.
 
 substitute user in for root:
 
-    # su user
+    su user
 
 update archlinux packages:
 
-    # sudo pacman -Syu
+    sudo pacman -Syu
 
 exit the substitute user with `ctrl + d`.
 
@@ -242,11 +242,11 @@ exit the substitute user with `ctrl + d`.
 
 enable network manager:
 
-    # systemctl enable NetworkManager
+    systemctl enable NetworkManager
 
 enable ly display manager:
 
-    # systemctl enable ly@tty2.service
+    systemctl enable ly@tty2.service
 
 ## 10 grub
 
@@ -254,13 +254,13 @@ enable ly display manager:
 
 install grub bootloader onto drive:
 
-    # grub-install /dev/drive
+    grub-install /dev/drive
 
 ### 10.2 configure grub
 
 create the `/boot/grub/grub.cfg` file:
 
-    # grub-mkconfig -o /boot/grub/grub.cfg
+    grub-mkconfig -o /boot/grub/grub.cfg
 
 ## 11 final steps
 
@@ -272,11 +272,11 @@ exit the `/mnt` root with `ctrl + d`.
 
 unmount all partitions:
 
-    # umount -R /mnt
+    umount -R /mnt
 
 ### 11.3 reboot
 
 reboot the device:
 
-    # reboot
+    reboot
 
