@@ -34,6 +34,8 @@ install extra packages with the `pacman` tool:
 
     sudo pacman -S package
 
+refer to `pkglist.md` for more information.
+
 ### 2.2 install yay
 
 clone into `yay` repository:
@@ -57,3 +59,5 @@ change directory into root:
 install extra packages with the `yay` tool from aur:
 
     yay -S package
+
+refer to `pkglist.md` for more information.
