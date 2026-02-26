@@ -61,3 +61,9 @@ install extra packages with the `yay` tool from aur:
     yay -S package
 
 refer to `pkglist.md` for more information.
+
+## 3 configuration
+
+### 3.1 font
+
+inst
