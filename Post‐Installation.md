@@ -111,4 +111,8 @@ edit font configuration file:
 
 exit text editor.
 
+rebuild font cache:
+
+    fc-cache -fv
+
 ### 3.3
