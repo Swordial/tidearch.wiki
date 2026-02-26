@@ -103,6 +103,14 @@ edit font configuration file:
 <!DOCTYPE fontconfig SYSTEM "urn:fontconfig:fonts.dtd">
 <fontconfig>
     <alias>
+        <family>serif</family>
+        <prefer><family>font</family></prefer>
+    </alias>
+    <alias>
+        <family>sans-serif</family>
+        <prefer><family>font</family></prefer>
+    </alias>
+    <alias>
         <family>monospace</family>
         <prefer><family>font</family></prefer>
     </alias>
