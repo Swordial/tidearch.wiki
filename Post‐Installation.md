@@ -68,7 +68,7 @@ install extra packages with the `uv` tool from pypi:
 
     uv install package
 
-## 3 configuration
+## 3 preliminary configuration
 
 ### 3.1 text editor
 
@@ -147,4 +147,20 @@ remove extra packages:
 
 ### 3.6 reboot
 
+reboot the device:
 
+    sudo reboot
+
+## 4 more configuration
+
+### 4.1 shell
+
+open shell configuration file:
+
+    text-editor ~/.config/shell/configuration_file
+
+### 4.2 terminal
+
+open terminal configuration file:
+
+    text-editor ~/.config/terminal/configuration_file
