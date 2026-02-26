@@ -123,4 +123,18 @@ rebuild font cache:
 
     fc-cache -fv
 
-### 3.3
+### 3.3 user directories
+
+update default directories:
+
+    xdg-user-dirs-update
+
+### 3.4 change shell
+
+list available shells:
+
+    chsh -l
+
+change current shell:
+
+    chsh -s /bin/shell
