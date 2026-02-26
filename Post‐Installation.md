@@ -76,6 +76,8 @@ configure text editor:
 
     text-editor
 
+exit text editor.
+
 edit text editor environment variable:
 
     export EDITOR=text-editor
@@ -84,4 +86,29 @@ edit visual editor environment variable:
 
     export VISUAL=text-editor
 
-### 3.2 
+### 3.2 font
+
+create `fontconfig` directory:
+
+    mkdir -p ~/.config/fontconfig
+
+open font configuration file:
+
+    ox ~/.config/fontconfig/fonts.conf
+
+edit font configuration file:
+
+```
+<?xml version="1.0"?>
+<!DOCTYPE fontconfig SYSTEM "urn:fontconfig:fonts.dtd">
+<fontconfig>
+    <alias>
+        <family>monospace</family>
+        <prefer><family>font</family></prefer>
+    </alias>
+</fontconfig>
+```
+
+exit text editor.
+
+### 3.3
