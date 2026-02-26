@@ -62,8 +62,12 @@ install extra packages with the `yay` tool from aur:
 
 refer to `pkglist.md` for more information.
 
+### 2.4 uv
+
+install extra packages with the `uv` tool from pypi:
+
+    uv install package
+
 ## 3 configuration
 
-### 3.1 font
-
-inst
+### 3.1
