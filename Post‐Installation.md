@@ -62,11 +62,17 @@ install extra packages with the `yay` tool from aur:
 
 refer to `pkglist.md` for more information.
 
-### 2.4 uv
+### 2.4 uv packages
 
 install extra packages with the `uv` tool from pypi:
 
     uv install package
+
+### 2.5 curl packages
+
+install extra packages with the `curl` tool:
+
+    curl -sS url | sh
 
 ## 3 preliminary configuration
 
@@ -164,3 +170,28 @@ open shell configuration file:
 open terminal configuration file:
 
     text-editor ~/.config/terminal/configuration_file
+
+### 4.3 starship
+
+open starship configuration file:
+
+    text-editor ~/.config/starship.toml
+
+edit starship configuration file:
+
+```
+"$schema" = 'https://starship.rs/config-schema.json'
+add_newline = true
+[character]
+success_symbol = '[➜](bold green)' 
+[package]
+disabled = true
+```
+
+### 4.4 file manager
+
+configure file manager:
+
+    file-manager
+
+### 4.5 
