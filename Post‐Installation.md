@@ -138,3 +138,13 @@ list available shells:
 change current shell:
 
     chsh -s /bin/shell
+
+### 3.5 remove packages
+
+remove extra packages:
+
+    sudo pacman -Rns package
+
+### 3.6 reboot
+
+
