@@ -70,4 +70,18 @@ install extra packages with the `uv` tool from pypi:
 
 ## 3 configuration
 
-### 3.1
+### 3.1 text editor
+
+configure text editor:
+
+    text-editor
+
+edit text editor environment variable:
+
+    export EDITOR=text-editor
+
+edit visual editor environment variable:
+
+    export VISUAL=text-editor
+
+### 3.2 
