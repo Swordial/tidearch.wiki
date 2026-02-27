@@ -194,4 +194,6 @@ configure file manager:
 
     file-manager
 
+delete unused 
+
 ### 4.5 
