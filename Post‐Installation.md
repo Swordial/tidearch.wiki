@@ -143,7 +143,7 @@ list available shells:
 
 change current shell:
 
-    chsh -s /bin/shell
+    chsh -s /usr/bin/shell
 
 ### 3.5 remove packages
 
