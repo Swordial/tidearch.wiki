@@ -34,21 +34,21 @@ install extra packages with the `pacman` tool:
 
     sudo pacman -S package
 
-refer to `pkglist.md` for more information.
+refer to `pkglist.md` and `expkglist.md` for more information.
 
-### 2.2 install yay
+### 2.2 install aur helper
 
-clone into `yay` repository:
+clone into repository:
 
-    git clone https://aur.archlinux.org/yay.git
+    git clone https://aur.archlinux.org/aur-helper.git
 
-change directory into `yay`:
+change directory into aur-helper:
 
-    cd yay
+    cd aur-helper
 
-make `yay` package:
+make aur-helper package:
 
-    makepkg -si
+    makepkg -fsri
 
 change directory into root:
 
@@ -56,11 +56,11 @@ change directory into root:
 
 ### 2.3 aur packages
 
-install extra packages with the `yay` tool from aur:
+install extra packages with the aur-helper tool from aur:
 
-    yay -S package
+    aur-helper -S package
 
-refer to `pkglist.md` for more information.
+refer to `pkglist.md` and `expkglist.md` for more information.
 
 ### 2.4 uv packages
 
@@ -68,11 +68,15 @@ install extra packages with the `uv` tool from pypi:
 
     uv install package
 
+refer to `pkglist.md` and `expkglist.md` for more information.
+
 ### 2.5 curl packages
 
 install extra packages with the `curl` tool:
 
     curl -sS url | sh
+
+refer to `pkglist.md` and `expkglist.md` for more information.
 
 ## 3 preliminary configuration
 
