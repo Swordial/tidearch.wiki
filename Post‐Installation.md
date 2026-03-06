@@ -163,19 +163,7 @@ reboot the device:
 
 ## 4 more configuration
 
-### 4.1 shell
-
-open shell configuration file:
-
-    text-editor ~/.config/shell/configuration_file
-
-### 4.2 terminal
-
-open terminal configuration file:
-
-    text-editor ~/.config/terminal/configuration_file
-
-### 4.3 starship
+### 4.1 starship
 
 open starship configuration file:
 
@@ -192,12 +180,40 @@ success_symbol = '[➜](bold green)'
 disabled = true
 ```
 
+### 4.2 shell
+
+open shell configuration file:
+
+    text-editor ~/.config/shell/configuration_file
+
+edit shell configuration file:
+
+    starship init fish | source
+
+### 4.3 terminal
+
+open terminal configuration file:
+
+    text-editor ~/.config/terminal/configuration_file
+
+edit terminal configuration file.
+
 ### 4.4 file manager
 
 configure file manager:
 
     file-manager
 
-delete unused 
+delete unused files if needed.
 
-### 4.5 
+### 4.5 browser
+
+configure browser:
+
+    browser
+
+## 4.6 reboot
+
+reboot the device:
+
+    reboot
