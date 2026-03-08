@@ -66,7 +66,7 @@ refer to `pkglist.md` and `expkglist.md` for more information.
 
 install extra packages with the `uv` tool from pypi:
 
-    uv install package
+    uv tool install package
 
 refer to `pkglist.md` and `expkglist.md` for more information.
 
