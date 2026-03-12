@@ -132,7 +132,9 @@ enable the swapspace:
 
 install linux kernel, firmware, and text editor:
 
-    pacstrap -K /mnt base base-devel linux linux-firmware sof-firmware grub efibootmgr networkmanager ly git nano
+```
+pacstrap -K /mnt base base-devel linux linux-firmware sof-firmware grub efibootmgr impala bluetui bluez-utils pipewire pipewire-pulse pipewire-alsa pipewire-jack wireplumber wiremix ly nano git
+```
 
 ## 6 configure system
 
@@ -238,13 +240,33 @@ exit the substitute user with `ctrl + d`.
 
 ### 9.1 enable services
 
-enable network manager:
+enable `iwd` network manager:
 
-    systemctl enable NetworkManager
+    systemctl enable iwd
 
-enable ly display manager:
+enable `dhcp` client:
+
+    systemctl enable dhcpcd
+
+enable bluetooth:
+
+    systemctl enable bluetooth
+
+enable `ly` display manager:
 
     systemctl enable ly@tty2.service
+
+enable `pipewire` audio service:
+
+    systemctl --user enable pipewire
+
+enable `pipewire-pulse` compatibility layer:
+
+    systemctl --user enable pipewire-pulse
+
+enable `wireplumber` session manager:
+
+    systemctl --user enable wireplumber
 
 ## 10 grub
 
