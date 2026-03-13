@@ -58,7 +58,9 @@ locally sign `chaotic-aur` key:
 
 install `chaotic-aur` keyring and mirrorlist:
 
+```
 pacman -U 'https://cdn-mirror.chaotic.cx/chaotic-aur/chaotic-keyring.pkg.tar.zst' 'https://cdn-mirror.chaotic.cx/chaotic-aur/chaotic-mirrorlist.pkg.tar.zst'
+```
 
 edit `/etc/pacman.conf`:
 
