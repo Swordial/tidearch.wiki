@@ -130,10 +130,10 @@ enable the swapspace:
 
 ### 5.1 install archlinux
 
-install linux kernel, firmware, and text editor:
+install linux kernel, firmware, boot manager, wifi, bluetooth, audio, display manager, git, and text editor:
 
 ```
-pacstrap -K /mnt base base-devel linux linux-firmware sof-firmware grub efibootmgr impala dhcpcd bluetui bluez-utils pipewire pipewire-pulse pipewire-alsa pipewire-jack wireplumber wiremix ly git nano
+pacstrap -K /mnt base base-devel linux linux-firmware sof-firmware grub efibootmgr driver impala dhcpcd bluetui bluez-utils pipewire pipewire-pulse pipewire-alsa pipewire-jack wireplumber wiremix ly git nano
 ```
 
 ## 6 configure system
