@@ -95,6 +95,12 @@ install `pmux`:
 
 ### 2.4 installation
 
+use the `pmux` package manager:
+
+    pmux
+
+install packages referring to `pkglist.md`.
+
 ## 3 preliminary configuration
 
 ### 3.1 text editor
