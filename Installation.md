@@ -133,7 +133,7 @@ enable the swapspace:
 install linux kernel, firmware, and text editor:
 
 ```
-pacstrap -K /mnt base base-devel linux linux-firmware sof-firmware grub efibootmgr impala bluetui bluez-utils pipewire pipewire-pulse pipewire-alsa pipewire-jack wireplumber wiremix ly nano git
+pacstrap -K /mnt base base-devel linux linux-firmware sof-firmware grub efibootmgr impala dhcpcd bluetui bluez-utils pipewire pipewire-pulse pipewire-alsa pipewire-jack wireplumber wiremix ly git nano
 ```
 
 ## 6 configure system
