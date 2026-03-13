@@ -48,9 +48,24 @@ change directory into root:
 
 ### 2.2 chaotic aur
 
-install `chaotic-aur` key:
+download `chaotic-aur` key:
 
+    pacman-key --recv-key 3056513887B78AEB --keyserver keyserver.ubuntu.com
 
+locally sign `chaotic-aur` key:
+
+    pacman-key --lsign-key 3056513887B78AEB
+
+install `chaotic-aur` keyring and mirrorlist:
+
+pacman -U 'https://cdn-mirror.chaotic.cx/chaotic-aur/chaotic-keyring.pkg.tar.zst' 'https://cdn-mirror.chaotic.cx/chaotic-aur/chaotic-mirrorlist.pkg.tar.zst'
+
+edit `/etc/pacman.conf`:
+
+```
+[chaotic-aur]
+Include = /etc/pacman.d/chaotic-mirrorlist
+```
 
 ### 2.3 pkgit
 
