@@ -1,14 +1,14 @@
 ## 1 wifi
 
-### 1.1 nmtui
+### 1.1 impala
 
-open the `nmtui` application:
+open the `impala` application:
 
-    nmtui
+    impala
 
 ### 1.2 connect to wifi network
 
-select `activate a connection`.
+switch to network pane with `tab`.
 
 connect to a wifi network.
 
@@ -16,7 +16,7 @@ enter the wifi network password.
 
 ### 1.3 exit
 
-navigate to `quit` to exit the `nmtui` application.
+exit the `impala` application with `esc`.
 
 ### 1.4 test wifi network
 
@@ -28,17 +28,9 @@ stop the command with `ctrl + c`.
 
 ## 2 packages
 
-### 2.1 pacman packages
+### 2.1 aur helper
 
-install extra packages with the `pacman` tool:
-
-    sudo pacman -S package
-
-refer to `pkglist.md` and `expkglist.md` for more information.
-
-### 2.2 install aur helper
-
-clone into repository:
+clone into repository of aur helper (i.e. `paru`):
 
     git clone https://aur.archlinux.org/aur-helper.git
 
@@ -54,29 +46,37 @@ change directory into root:
 
     cd
 
-### 2.3 aur packages
+### 2.2 chaotic aur
 
-install extra packages with the aur-helper tool from aur:
+install `chaotic-aur` key:
 
-    aur-helper -S package
 
-refer to `pkglist.md` and `expkglist.md` for more information.
 
-### 2.4 uv packages
+### 2.3 pkgit
 
-install extra packages with the `uv` tool from pypi:
+clone into repository of `pkgit`:
 
-    uv tool install package
+    git clone https://github.com/dacctal/pkgit
 
-refer to `pkglist.md` and `expkglist.md` for more information.
+change director into `pkgit`:
 
-### 2.5 curl packages
+    cd pkgit
 
-install extra packages with the `curl` tool:
+run the install script:
 
-    curl -sS url | sh
+    ./install-system.sh
 
-refer to `pkglist.md` and `expkglist.md` for more information.
+### 2.4 pmux
+
+use `pkgit` to install `pmux` package manager:
+
+    pkgit add https://github.com/Mjoyufull/pmux
+
+install `pmux`:
+
+    pkgit install pmux
+
+### 2.4 installation
 
 ## 3 preliminary configuration
 
