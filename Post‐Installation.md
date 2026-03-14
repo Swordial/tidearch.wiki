@@ -103,23 +103,29 @@ install packages referring to `pkglist.md`.
 
 ## 3 preliminary configuration
 
-### 3.1 text editor
+### 3.1 user directories
 
-configure text editor:
+update default directories:
 
-    text-editor
+    xdg-user-dirs-update
 
-exit text editor.
+### 3.2 change shell
 
-edit text editor environment variable:
+list available shells:
 
-    export EDITOR=text-editor
+    chsh -l
 
-edit visual editor environment variable:
+change current shell:
 
-    export VISUAL=text-editor
+    chsh -s /usr/bin/shell
 
-### 3.2 font
+### 3.3 reboot
+
+reboot the device:
+
+    sudo reboot
+
+### 3.4 font
 
 create `fontconfig` directory:
 
@@ -155,34 +161,6 @@ exit text editor.
 rebuild font cache:
 
     fc-cache -fv
-
-### 3.3 user directories
-
-update default directories:
-
-    xdg-user-dirs-update
-
-### 3.4 change shell
-
-list available shells:
-
-    chsh -l
-
-change current shell:
-
-    chsh -s /usr/bin/shell
-
-### 3.5 remove packages
-
-remove extra packages:
-
-    sudo pacman -Rns package
-
-### 3.6 reboot
-
-reboot the device:
-
-    sudo reboot
 
 ## 4 more configuration
 
