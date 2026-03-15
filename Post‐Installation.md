@@ -127,7 +127,7 @@ create `fontconfig` directory:
 
 open font configuration file:
 
-    ox ~/.config/fontconfig/fonts.conf
+    text-editor ~/.config/fontconfig/fonts.conf
 
 edit font configuration file:
 
@@ -156,7 +156,23 @@ rebuild font cache:
 
     fc-cache -fv
 
-### 3.3 reboot
+### 3.4 compositor
+
+create `mango` directory:
+
+    mkdir -p ~/.config/mango
+
+copy default configuration file:
+
+    cp /etc/mango/config.conf ~/.config/mango/config.conf
+
+open mango configuration file:
+
+    text-editor ~/.config/mango/config.conf
+
+edit mango configuration file.
+
+### 3.5 reboot
 
 reboot the device:
 
@@ -164,13 +180,45 @@ reboot the device:
 
 ## 4 more configuration
 
-### 4.1 starship
+### 4.1 environment variables
 
-open starship configuration file:
+set default text editor:
 
-    text-editor ~/.config/starship/config.toml
+    set -Ux EDITOR text-editor
 
-### 4.2 shell
+set default visual editor:
+
+    set -Ux VISUAL text-editor
+
+remove fish greeting:
+
+    set -Ux fish_greeting
+
+set default fish cursor:
+
+    set -Ux fish_cursor_default line blink
+
+set starship configuration path:
+
+    set -Ux STARSHIP_CONFIG ~/.config/starship/config.toml
+
+### 4.2 alias
+
+define configuration aliases (i.e. `cmango`):
+
+    alias alias='command'
+
+save the alias:
+
+    funcsave alias
+
+### 4.3 uv
+
+update uv tool shell:
+
+    uv tool update shell
+
+### 4.4 shell
 
 open shell configuration file:
 
@@ -180,7 +228,7 @@ edit shell configuration file:
 
     starship init fish | source
 
-### 4.3 terminal
+### 4.5 terminal
 
 open terminal configuration file:
 
@@ -188,7 +236,37 @@ open terminal configuration file:
 
 edit terminal configuration file.
 
-### 4.4 file manager
+### 4.6 prompt
+
+create `starship` directory:
+
+    mkdir -p ~/.config/starship
+
+open starship configuration file:
+
+    text-editor ~/.config/starship/config.toml
+
+edit starship configuration file:
+
+### 4.7 app launcher
+
+create `otter-launcher` and `fsel` directories.
+
+    mkdir -p ~/.config/otter-launcher ~/.config/fsel
+
+open otter-launcher configuration file:
+
+    text-editor ~/.config/otter-launcher/config.toml
+
+edit otter-launcher configuration file.
+
+open fsel configuration file:
+
+    text-editor ~/.config/fsel/config.toml
+
+edit fsel configuration file.
+
+### 4.8 file manager
 
 configure file manager:
 
@@ -196,7 +274,7 @@ configure file manager:
 
 delete unused files if needed (i.e. `~/.bashrc`).
 
-### 4.5 browser
+### 4.9 browser
 
 configure browser:
 
