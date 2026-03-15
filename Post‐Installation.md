@@ -204,7 +204,7 @@ set starship configuration path:
 
 ### 4.2 alias
 
-define configuration aliases (i.e. `cmango`):
+define configuration aliases (i.e. `ls`):
 
     alias alias='command'
 
