@@ -194,7 +194,7 @@ configure file manager:
 
     file-manager
 
-delete unused files if needed (i.e. `.bashrc`).
+delete unused files if needed (i.e. `~/.bashrc`).
 
 ### 4.5 browser
 
