@@ -272,9 +272,9 @@ enable `wireplumber` session manager:
 
 ### 10.1 install grub
 
-install grub bootloader onto drive:
+install grub bootloader:
 
-    grub-install /dev/drive
+    grub-install
 
 ### 10.2 configure grub
 
