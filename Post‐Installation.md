@@ -168,13 +168,13 @@ reboot the device:
 
 open starship configuration file:
 
-    text-editor ~/.config/starship.toml
+    text-editor ~/.config/starship/config.toml
 
 ### 4.2 shell
 
 open shell configuration file:
 
-    text-editor ~/.config/shell/configuration_file
+    text-editor ~/.config/fish/config.fish
 
 edit shell configuration file:
 
