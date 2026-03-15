@@ -28,11 +28,11 @@ connect to a wifi network:
 
 enter the wifi network password.
 
-### 1.3 exit 
+### 1.4 exit 
 
 exit the `iwd` tool with `ctrl + d`.
 
-### 1.4 test wifi network
+### 1.5 test wifi network
 
 ping a website to test the wifi network:
 
