@@ -103,12 +103,6 @@ install packages referring to `pkglist.md`.
 
 ## 3 preliminary configuration
 
-### 3.1 user directories
-
-update default directories:
-
-    xdg-user-dirs-update
-
 ### 3.2 change shell
 
 list available shells:
@@ -119,11 +113,11 @@ change current shell:
 
     chsh -s /usr/bin/shell
 
-### 3.3 reboot
+### 3.1 user directories
 
-reboot the device:
+update default directories:
 
-    sudo reboot
+    xdg-user-dirs-update
 
 ### 3.4 font
 
@@ -162,6 +156,12 @@ rebuild font cache:
 
     fc-cache -fv
 
+### 3.3 reboot
+
+reboot the device:
+
+    sudo reboot
+
 ## 4 more configuration
 
 ### 4.1 starship
@@ -169,17 +169,6 @@ rebuild font cache:
 open starship configuration file:
 
     text-editor ~/.config/starship.toml
-
-edit starship configuration file:
-
-```
-"$schema" = 'https://starship.rs/config-schema.json'
-add_newline = true
-[character]
-success_symbol = '[➜](bold green)' 
-[package]
-disabled = true
-```
 
 ### 4.2 shell
 
@@ -205,16 +194,10 @@ configure file manager:
 
     file-manager
 
-delete unused files if needed.
+delete unused files if needed (i.e. `.bashrc`).
 
 ### 4.5 browser
 
 configure browser:
 
     browser
-
-## 4.6 reboot
-
-reboot the device:
-
-    reboot
