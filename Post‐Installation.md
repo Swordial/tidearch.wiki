@@ -93,7 +93,7 @@ install `pmux`:
 
     pkgit install pmux
 
-### 2.4 installation
+### 2.5 installation
 
 use the `pmux` package manager:
 
@@ -103,7 +103,7 @@ install packages referring to `pkglist.md`.
 
 ## 3 preliminary configuration
 
-### 3.2 change shell
+### 3.1 change shell
 
 list available shells:
 
@@ -113,13 +113,13 @@ change current shell:
 
     chsh -s /usr/bin/shell
 
-### 3.1 user directories
+### 3.2 user directories
 
 update default directories:
 
     xdg-user-dirs-update
 
-### 3.4 font
+### 3.3 font
 
 create `fontconfig` directory:
 
