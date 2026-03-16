@@ -81,7 +81,7 @@ change director into `pkgit`:
 
 run the install script:
 
-    ./install-system.sh
+    sudo ./install-system.sh
 
 ### 2.4 pmux
 
@@ -106,16 +106,6 @@ use the `pmux` package manager:
 install packages referring to `pkglist.md`.
 
 ## 3 preliminary configuration
-
-### 3.1 change shell
-
-list available shells:
-
-    chsh -l
-
-change current shell:
-
-    chsh -s /usr/bin/shell
 
 ### 3.2 user directories
 
