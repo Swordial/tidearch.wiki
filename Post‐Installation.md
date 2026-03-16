@@ -204,7 +204,7 @@ set starship configuration path:
 
 ### 4.2 alias
 
-define configuration aliases (i.e. `ls`):
+define configuration aliases (i.e. `cmango`):
 
     alias alias='command'
 
@@ -212,11 +212,19 @@ save the alias:
 
     funcsave alias
 
+define file list alias:
+
+    alias ls='eza -al --icons=always --group-directories-first'
+
+save the alias:
+
+    funcsave ls
+
 ### 4.3 uv
 
 update uv tool shell:
 
-    uv tool update shell
+    uv tool update-shell
 
 ### 4.4 shell
 
