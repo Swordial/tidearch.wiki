@@ -93,13 +93,21 @@ install `pmux`:
 
     sudo pkgit install pmux
 
+create pmux binary:
+
+    sudo cp /var/pkgit/build/pmux/HEAD/target/release/pmux /usr/bin/pmux
+
 ### 2.5 installation
 
-update all repositories:
+update `pacman` package manager repositories:
 
     sudo pacman -Syu
 
-use the `pmux` package manager:
+update `pmux` package manager repositories and build cache:
+
+    pmux -Syy
+
+open the `pmux` package manager tool:
 
     pmux
 
