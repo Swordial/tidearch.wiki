@@ -113,15 +113,21 @@ open the `pmux` package manager tool:
 
 install packages referring to `pkglist.md`.
 
+use the `uv` tool:
+
+    uv tool install package
+
+install packages referring to `pkglist.md`.
+
 ## 3 preliminary configuration
 
-### 3.2 user directories
+### 3.1 user directories
 
 update default directories:
 
     xdg-user-dirs-update
 
-### 3.3 font
+### 3.2 font
 
 create `fontconfig` directory:
 
@@ -158,7 +164,7 @@ rebuild font cache:
 
     fc-cache -fv
 
-### 3.4 compositor
+### 3.3 compositor
 
 create `mango` directory:
 
@@ -174,7 +180,7 @@ open mango configuration file:
 
 edit mango configuration file.
 
-### 3.5 reboot
+### 3.4 reboot
 
 reboot the device:
 
