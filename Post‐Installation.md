@@ -91,7 +91,7 @@ use `pkgit` to install `pmux` package manager:
 
 install `pmux`:
 
-    pkgit install pmux
+    sudo pkgit install pmux
 
 ### 2.5 installation
 
