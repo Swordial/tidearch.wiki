@@ -52,6 +52,8 @@ open the `cfdisk` tool with the drive that you will boot archlinux on:
 
     cfdisk /dev/drive
 
+navigate to `gpt` if prompted for partition table type.
+
 navigate to `[delete]` for each existing partition.
 
 ### 2.2 write changes
