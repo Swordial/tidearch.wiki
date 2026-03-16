@@ -210,7 +210,7 @@ set a root password:
 
 add a user:
 
-    useradd -m -G wheel -s /bin/fish user
+    useradd -m -G wheel -s /usr/bin/fish user
 
 ### 8.4 user password
 
