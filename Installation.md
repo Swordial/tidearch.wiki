@@ -135,7 +135,7 @@ enable the swapspace:
 install linux kernel, firmware, boot manager, wifi, bluetooth, audio, display manager, git, and text editor:
 
 ```
-pacstrap -K /mnt base base-devel linux-zen linux-firmware sof-firmware grub efibootmgr driver impala dhcpcd bluetui bluez bluez-utils pipewire pipewire-pulse pipewire-alsa pipewire-jack wireplumber wiremix ly fish git nano
+pacstrap -K /mnt base base-devel linux-zen linux-firmware sof-firmware grub efibootmgr driver impala dhcpcd bluetui bluez bluez-utils pipewire pipewire-pulse pipewire-alsa pipewire-jack wireplumber wiremix ly fish git nano lua rust go clang ruby nim zig perl r
 ```
 
 ## 6 configure system
