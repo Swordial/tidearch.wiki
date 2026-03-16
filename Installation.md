@@ -256,7 +256,11 @@ enable bluetooth:
 
 enable `ly` display manager:
 
-    systemctl enable ly@tty2.service
+    systemctl enable ly@tty2
+
+enable `timesyncd`:
+
+    systemctl enable systemd-timesyncd
 
 enable `pipewire` audio service:
 
