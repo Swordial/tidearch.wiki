@@ -50,19 +50,19 @@ change directory into root:
 
 download `chaotic-aur` key:
 
-    pacman-key --recv-key 3056513887B78AEB --keyserver keyserver.ubuntu.com
+    sudo pacman-key --recv-key 3056513887B78AEB --keyserver keyserver.ubuntu.com
 
 locally sign `chaotic-aur` key:
 
-    pacman-key --lsign-key 3056513887B78AEB
+    sudo pacman-key --lsign-key 3056513887B78AEB
 
 install `chaotic-aur` keyring and mirrorlist:
 
 ```
-pacman -U 'https://cdn-mirror.chaotic.cx/chaotic-aur/chaotic-keyring.pkg.tar.zst' 'https://cdn-mirror.chaotic.cx/chaotic-aur/chaotic-mirrorlist.pkg.tar.zst'
+sudo pacman -U 'https://cdn-mirror.chaotic.cx/chaotic-aur/chaotic-keyring.pkg.tar.zst' 'https://cdn-mirror.chaotic.cx/chaotic-aur/chaotic-mirrorlist.pkg.tar.zst'
 ```
 
-edit `/etc/pacman.conf`:
+edit `/etc/pacman.conf` with admin permissions:
 
 ```
 [chaotic-aur]
@@ -94,6 +94,10 @@ install `pmux`:
     pkgit install pmux
 
 ### 2.5 installation
+
+update all repositories:
+
+    sudo pacman -Syu
 
 use the `pmux` package manager:
 
