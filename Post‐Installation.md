@@ -260,7 +260,7 @@ open starship configuration file:
 
     text-editor ~/.config/starship/config.toml
 
-edit starship configuration file:
+edit starship configuration file.
 
 ### 4.6 app launcher
 
