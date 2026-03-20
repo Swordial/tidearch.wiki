@@ -69,35 +69,25 @@ edit `/etc/pacman.conf` with admin permissions:
 Include = /etc/pacman.d/chaotic-mirrorlist
 ```
 
-### 2.3 pkgit
+### 2.3 pmux
 
-clone into repository of `pkgit`:
+clone into repository of `pmux` package manager:
 
-    git clone https://github.com/dacctal/pkgit
+    git clone https://github.com/Mjoyufull/pmux
 
-change director into `pkgit`:
+change direction into pmux:
 
-    cd pkgit
+    cd pmux
 
-run the install script:
+build package with `cargo`:
 
-    sudo ./install-system.sh
+    sudo cargo build --release
 
-### 2.4 pmux
+create the `pmux` binary:
 
-use `pkgit` to install `pmux` package manager:
+    sudo cp target/release/pmux /usr/local/bin
 
-    pkgit add https://github.com/Mjoyufull/pmux
-
-install `pmux`:
-
-    sudo pkgit install pmux
-
-create pmux binary:
-
-    sudo cp /var/pkgit/build/pmux/HEAD/target/release/pmux /usr/bin/pmux
-
-### 2.5 installation
+### 2.4 installation
 
 update `pacman` package manager repositories:
 
