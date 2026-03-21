@@ -292,19 +292,17 @@ create the `/boot/grub/grub.cfg` file:
 
     grub-mkconfig -o /boot/grub/grub.cfg
 
-## 11 final steps
-
-### 11.1 exit
-
 exit the `/mnt` root with `ctrl + d`.
 
-### 11.2 unmount partitions
+## 11 final steps
+
+### 11.1 unmount partitions
 
 unmount all partitions:
 
     umount -R /mnt
 
-### 11.3 reboot
+### 11.2 reboot
 
 reboot the device:
 
