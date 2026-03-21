@@ -16,7 +16,7 @@ enter the wifi network password.
 
 ### 1.3 exit
 
-exit the `impala` application with `esc`.
+exit the `impala` application with `ctrl + q`.
 
 ### 1.4 test wifi network
 
