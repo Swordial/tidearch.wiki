@@ -78,13 +78,9 @@ Include = /etc/pacman.d/chaotic-mirrorlist
 
 use the aur helper to install `pacsea`:
 
-    aur-helper -S pacsea-bin
+    aur-helper -Syyu pacsea-bin
 
 ### 2.4 installation
-
-update `pacman` package manager repositories:
-
-    sudo pacman -Syyu
 
 open the `pacsea` package manager tool:
 
