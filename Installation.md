@@ -130,10 +130,10 @@ enable the swapspace:
 
 ### 5.1 install archlinux
 
-install linux kernel, firmware, boot manager, wifi, bluetooth, audio, display manager, git, text editor, and drivers (i.e. `nvidia-open`):
+install linux kernel, firmware, boot manager, wifi, bluetooth, audio, display manager, git, text editor, and drivers (i.e. _nvidia-open-dkms_):
 
 ```
-pacstrap -K /mnt base base-devel linux linux-zen linux-firmware sof-firmware grub efibootmgr impala dhcpcd bluetui bluez bluez-utils pipewire pipewire-pulse pipewire-alsa pipewire-jack wireplumber wiremix mpd ly fish git nano lua rust go clang ruby nim zig perl r drivers
+pacstrap -K /mnt base base-devel linux linux-zen linux-firmware sof-firmware grub efibootmgr impala dhcpcd bluetui bluez bluez-utils pipewire pipewire-pulse pipewire-alsa pipewire-jack wireplumber wiremix mpd ly fish git nano lua rust go clang ruby nim zig perl r driver driver-utils
 ```
 
 ## 6 configure system
