@@ -79,7 +79,7 @@ use the aur helper to install `pacsea`:
 
 update `pacman` package manager repositories:
 
-    sudo pacman -Syu
+    sudo pacman -Syyu
 
 open the `pacsea` package manager tool:
 
