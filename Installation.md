@@ -135,7 +135,7 @@ enable the swapspace:
 install linux kernel, firmware, boot manager, wifi, bluetooth, audio, display manager, git, text editor, and drivers (i.e. `nvidia-open`):
 
 ```
-pacstrap -K /mnt base base-devel linux-zen linux-firmware sof-firmware grub efibootmgr impala dhcpcd bluetui bluez bluez-utils pipewire pipewire-pulse pipewire-alsa pipewire-jack wireplumber wiremix ly fish git nano lua rust go clang ruby nim zig perl r drivers
+pacstrap -K /mnt base base-devel linux-zen linux-firmware sof-firmware grub efibootmgr impala dhcpcd bluetui bluez bluez-utils pipewire pipewire-pulse pipewire-alsa pipewire-jack wireplumber wiremix mpd ly fish git nano lua rust go clang ruby nim zig perl r drivers
 ```
 
 ## 6 configure system
@@ -261,6 +261,10 @@ enable `ly` display manager:
 enable `timesyncd`:
 
     systemctl enable systemd-timesyncd
+
+enable `mpd` daemon:
+
+    systemctl enable mpd
 
 enable `pipewire` audio service:
 
