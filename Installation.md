@@ -36,7 +36,7 @@ exit the `iwd` tool with `ctrl + d`.
 
 ping a website to test the wifi network:
 
-    ping ping.archlinux.org
+    ping -c 3 ping.archlinux.org
 
 stop the command with `ctrl + c`.
 
