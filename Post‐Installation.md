@@ -60,9 +60,16 @@ install `chaotic-aur` keyring and mirrorlist:
 sudo pacman -U 'https://cdn-mirror.chaotic.cx/chaotic-aur/chaotic-keyring.pkg.tar.zst' 'https://cdn-mirror.chaotic.cx/chaotic-aur/chaotic-mirrorlist.pkg.tar.zst'
 ```
 
-edit `/etc/pacman.conf` with admin permissions:
+edit the `/etc/pacman.conf` file:
+
+    sudo nano /etc/pacman.conf
+
+add the following lines:
 
 ```
+[multilib]
+Include = /etc/pacman.d/mirrorlist
+
 [chaotic-aur]
 Include = /etc/pacman.d/chaotic-mirrorlist
 ```
