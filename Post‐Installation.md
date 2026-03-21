@@ -42,7 +42,7 @@ make aur-helper package:
 
     makepkg -fsri
 
-change directory into root:
+change directory into home:
 
     cd
 
@@ -69,23 +69,11 @@ edit `/etc/pacman.conf` with admin permissions:
 Include = /etc/pacman.d/chaotic-mirrorlist
 ```
 
-### 2.3 pmux
+### 2.3 pacsea
 
-clone into repository of `pmux` package manager:
+use the aur helper to install `pacsea`:
 
-    git clone https://github.com/Mjoyufull/pmux
-
-change direction into pmux:
-
-    cd pmux
-
-build package with `cargo`:
-
-    sudo cargo build --release
-
-create the `pmux` binary:
-
-    sudo cp target/release/pmux /usr/local/bin
+    aur-helper -S pacsea-bin
 
 ### 2.4 installation
 
@@ -93,13 +81,9 @@ update `pacman` package manager repositories:
 
     sudo pacman -Syu
 
-update `pmux` package manager repositories and build cache:
+open the `pacsea` package manager tool:
 
-    pmux -Syy
-
-open the `pmux` package manager tool:
-
-    pmux
+    pacsea
 
 install packages referring to `pkglist.md`.
 
