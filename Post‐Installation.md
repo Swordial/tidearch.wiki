@@ -82,9 +82,9 @@ use the aur helper to install `pacsea`:
 
 ### 2.4 installation
 
-open the `pacsea` package manager tool:
+use the aur helper to install compositor:
 
-    pacsea
+    aur-helper -S compositor
 
 install packages referring to `pkglist.md`.
 
