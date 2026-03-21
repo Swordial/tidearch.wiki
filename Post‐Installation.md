@@ -24,8 +24,6 @@ ping a website to test the wifi network:
 
     ping -c 3 ping.archlinux.org
 
-stop the command with `ctrl + c`.
-
 ## 2 packages
 
 ### 2.1 aur helper
