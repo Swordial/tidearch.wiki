@@ -82,9 +82,9 @@ use the aur helper to install `pacsea`:
 
 ### 2.4 installation
 
-use the aur helper to install compositor:
+use the aur helper to install `mango`:
 
-    aur-helper -S compositor
+    aur-helper -S mangowm
 
 install packages referring to `pkglist.md`.
 
@@ -139,7 +139,7 @@ rebuild font cache:
 
     fc-cache -fv
 
-### 3.3 compositor
+### 3.3 mangowm
 
 create `mango` directory:
 
