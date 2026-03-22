@@ -94,7 +94,7 @@ create `fontconfig` directory:
 
 open font configuration file:
 
-    text-editor ~/.config/fontconfig/fonts.conf
+    nano ~/.config/fontconfig/fonts.conf
 
 edit font configuration file:
 
@@ -135,7 +135,7 @@ copy default configuration file:
 
 open mango configuration file:
 
-    text-editor ~/.config/mango/config.conf
+    nano ~/.config/mango/config.conf
 
 edit mango configuration file.
 
