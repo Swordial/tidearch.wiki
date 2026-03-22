@@ -215,7 +215,9 @@ install tabby cat extension.
 
 install stylus extension for further configuration.
 
-### 4.9 environment variables
+## 5 defaults
+
+### 5.1 environment variables
 
 set default text editor:
 
@@ -241,7 +243,7 @@ set starship configuration path:
 
     set -Ux STARSHIP_CONFIG ~/.config/starship/config.toml
 
-### 4.10 alias
+### 5.2 aliases
 
 define configuration aliases (i.e. _cmango_):
 
