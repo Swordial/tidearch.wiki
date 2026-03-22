@@ -149,6 +149,10 @@ reboot the device:
 
 ### 4.1 packages
 
+use `pacsea` tool:
+
+    pacsea
+
 install packages referring to `pkglist.md`.
 
 use the `uv` tool:
