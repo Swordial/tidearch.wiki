@@ -26,25 +26,7 @@ ping a website to test the wifi network:
 
 ## 2 packages
 
-### 2.1 aur helper
-
-clone into repository of aur helper (i.e. _paru_):
-
-    git clone https://aur.archlinux.org/aur-helper.git
-
-change directory into aur-helper:
-
-    cd aur-helper
-
-make aur-helper package:
-
-    makepkg -fsri
-
-change directory into home:
-
-    cd
-
-### 2.2 chaotic aur
+### 2.1 chaotic aur
 
 download `chaotic-aur` key:
 
@@ -74,15 +56,15 @@ Include = /etc/pacman.d/mirrorlist
 Include = /etc/pacman.d/chaotic-mirrorlist
 ```
 
-### 2.3 base
+### 2.2 base
+
+use `pacman` package manager to install aur helper, terminal, nerd font, and xwayland:
+
+    sudo pacman -Syyu aur-helper terminal font xorg-xwayland
 
 use aur helper to install `pacsea` and `mango`:
 
-    aur-helper -Syyu pacsea-bin mangowm
-
-use `pacman` package manager to install terminal, nerd font, and xwayland:
-
-    sudo pacman -S terminal font xorg-xwayland
+    aur-helper -S pacsea-bin mangowm
 
 ## 3 preliminary configuration
 
@@ -161,7 +143,79 @@ use the `uv` tool:
 
 install packages referring to `pkglist.md`.
 
-### 4.2 environment variables
+### 4.2 user directories
+
+update default directories:
+
+    xdg-user-dirs-update
+
+### 4.3 shell
+
+open shell configuration file:
+
+    text-editor ~/.config/fish/config.fish
+
+edit shell configuration file:
+
+    starship init fish | source
+
+### 4.4 terminal
+
+open terminal configuration file:
+
+    text-editor ~/.config/terminal/configuration_file
+
+edit terminal configuration file.
+
+### 4.5 prompt
+
+create `starship` directory:
+
+    mkdir -p ~/.config/starship
+
+open starship configuration file:
+
+    text-editor ~/.config/starship/config.toml
+
+edit starship configuration file.
+
+### 4.6 file manager
+
+configure file manager:
+
+    file-manager
+
+delete unused files if needed (i.e. _.bashrc_).
+
+### 4.7 app launcher
+
+create `otter-launcher` and `fsel` directories.
+
+    mkdir -p ~/.config/otter-launcher ~/.config/fsel
+
+open otter-launcher configuration file:
+
+    text-editor ~/.config/otter-launcher/config.toml
+
+edit otter-launcher configuration file.
+
+open fsel configuration file:
+
+    text-editor ~/.config/fsel/config.toml
+
+edit fsel configuration file.
+
+### 4.8 browser
+
+configure browser:
+
+    browser
+
+install tabby cat extension.
+
+install stylus extension for further configuration.
+
+### 4.9 environment variables
 
 set default text editor:
 
@@ -187,7 +241,7 @@ set starship configuration path:
 
     set -Ux STARSHIP_CONFIG ~/.config/starship/config.toml
 
-### 4.3 alias
+### 4.10 alias
 
 define configuration aliases (i.e. _cmango_):
 
@@ -204,75 +258,3 @@ define file list alias:
 save the alias:
 
     funcsave ls
-
-### 4.4 user directories
-
-update default directories:
-
-    xdg-user-dirs-update
-
-### 4.5 shell
-
-open shell configuration file:
-
-    text-editor ~/.config/fish/config.fish
-
-edit shell configuration file:
-
-    starship init fish | source
-
-### 4.6 terminal
-
-open terminal configuration file:
-
-    text-editor ~/.config/terminal/configuration_file
-
-edit terminal configuration file.
-
-### 4.7 prompt
-
-create `starship` directory:
-
-    mkdir -p ~/.config/starship
-
-open starship configuration file:
-
-    text-editor ~/.config/starship/config.toml
-
-edit starship configuration file.
-
-### 4.8 app launcher
-
-create `otter-launcher` and `fsel` directories.
-
-    mkdir -p ~/.config/otter-launcher ~/.config/fsel
-
-open otter-launcher configuration file:
-
-    text-editor ~/.config/otter-launcher/config.toml
-
-edit otter-launcher configuration file.
-
-open fsel configuration file:
-
-    text-editor ~/.config/fsel/config.toml
-
-edit fsel configuration file.
-
-### 4.9 file manager
-
-configure file manager:
-
-    file-manager
-
-delete unused files if needed (i.e. _.bashrc_).
-
-### 4.10 browser
-
-configure browser:
-
-    browser
-
-install tabby cat extension.
-
-install stylus extension for further configuration.
