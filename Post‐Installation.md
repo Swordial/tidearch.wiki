@@ -58,9 +58,9 @@ Include = /etc/pacman.d/chaotic-mirrorlist
 
 ### 2.2 base
 
-use `pacman` package manager to install `paru`, `ghostty`, a nerd font, and xwayland support:
+use `pacman` package manager to install `paru`, `ghostty`, `helium-browser`, a nerd font, and xwayland support:
 
-    sudo pacman -Syyu paru-git ghostty font xorg-xwayland
+    sudo pacman -Syyu paru-git ghostty helium-browser-bin font xorg-xwayland
 
 sync file databases:
 
