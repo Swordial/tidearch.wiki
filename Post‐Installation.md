@@ -66,9 +66,9 @@ sync file databases:
 
     sudo pacman -Fyy
 
-use aur helper to install `pacsea` and `mango`:
+use aur helper to install `pacsea`, `mango`, and a text editor:
 
-    aur-helper -S pacsea-bin mangowm
+    aur-helper -S pacsea-bin mangowm text-editor
 
 ## 3 preliminary configuration
 
