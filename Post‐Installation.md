@@ -58,9 +58,9 @@ Include = /etc/pacman.d/chaotic-mirrorlist
 
 ### 2.2 base
 
-use `pacman` package manager to install aur helper, terminal, nerd font, and xwayland:
+use `pacman` package manager to install `paru`, `ghostty`, a nerd font, and xwayland support:
 
-    sudo pacman -Syyu aur-helper terminal font xorg-xwayland
+    sudo pacman -Syyu paru-git ghostty font xorg-xwayland
 
 sync file databases:
 
