@@ -68,7 +68,7 @@ use aur helper to install `pacsea` and `mango`:
 
 ## 3 preliminary configuration
 
-### 3.2 font
+### 3.1 font
 
 create `fontconfig` directory:
 
@@ -105,7 +105,7 @@ rebuild font cache:
 
     fc-cache -fv
 
-### 3.3 mangowm
+### 3.2 mangowm
 
 create `mango` directory:
 
@@ -121,7 +121,7 @@ open mango configuration file:
 
 edit mango configuration file.
 
-### 3.5 reboot
+### 3.3 reboot
 
 reboot the device:
 
