@@ -80,9 +80,9 @@ use aur helper to install `pacsea` and `mango`:
 
     aur-helper -Syyu pacsea-bin mangowm
 
-use `pacman` package manager to install nerd font (i.e. _otf-geist-mono-nerd_):
+use `pacman` package manager to install terminal and nerd font:
 
-    sudo pacman -S font
+    sudo pacman -S terminal font
 
 ## 3 preliminary configuration
 
