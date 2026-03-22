@@ -80,9 +80,9 @@ use aur helper to install `pacsea` and `mango`:
 
     aur-helper -Syyu pacsea-bin mangowm
 
-use `pacman` package manager to install terminal and nerd font:
+use `pacman` package manager to install terminal, nerd font, and xwayland:
 
-    sudo pacman -S terminal font
+    sudo pacman -S terminal font xorg-xwayland
 
 ## 3 preliminary configuration
 
