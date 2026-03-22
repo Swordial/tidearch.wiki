@@ -28,7 +28,7 @@ ping a website to test the wifi network:
 
 ### 2.1 aur helper
 
-clone into repository of aur helper (i.e. `paru`):
+clone into repository of aur helper (i.e. _paru_):
 
     git clone https://aur.archlinux.org/aur-helper.git
 
