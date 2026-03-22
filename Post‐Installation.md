@@ -82,12 +82,6 @@ use the aur helper to install `pacsea` and `mango`:
 
 ## 3 preliminary configuration
 
-### 3.1 user directories
-
-update default directories:
-
-    xdg-user-dirs-update
-
 ### 3.2 font
 
 create `fontconfig` directory:
@@ -203,7 +197,13 @@ save the alias:
 
     funcsave ls
 
-### 4.4 shell
+### 4.4 user directories
+
+update default directories:
+
+    xdg-user-dirs-update
+
+### 4.5 shell
 
 open shell configuration file:
 
@@ -213,7 +213,7 @@ edit shell configuration file:
 
     starship init fish | source
 
-### 4.5 terminal
+### 4.6 terminal
 
 open terminal configuration file:
 
@@ -221,7 +221,7 @@ open terminal configuration file:
 
 edit terminal configuration file.
 
-### 4.6 prompt
+### 4.7 prompt
 
 create `starship` directory:
 
@@ -233,7 +233,7 @@ open starship configuration file:
 
 edit starship configuration file.
 
-### 4.7 app launcher
+### 4.8 app launcher
 
 create `otter-launcher` and `fsel` directories.
 
@@ -251,7 +251,7 @@ open fsel configuration file:
 
 edit fsel configuration file.
 
-### 4.8 file manager
+### 4.9 file manager
 
 configure file manager:
 
@@ -259,7 +259,7 @@ configure file manager:
 
 delete unused files if needed (i.e. _.bashrc_).
 
-### 4.9 browser
+### 4.10 browser
 
 configure browser:
 
