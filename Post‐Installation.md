@@ -179,7 +179,7 @@ create `starship` directory:
 
 open starship configuration file:
 
-    text-editor ~/.config/starship/config.toml
+    text-editor ~/.config/starship/starship.toml
 
 edit starship configuration file.
 
@@ -245,7 +245,7 @@ add additional path for uv:
 
 set starship configuration path:
 
-    set -Ux STARSHIP_CONFIG ~/.config/starship/config.toml
+    set -Ux STARSHIP_CONFIG ~/.config/starship/starship.toml
 
 ### 5.2 aliases
 
