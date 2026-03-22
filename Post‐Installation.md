@@ -80,19 +80,11 @@ use the aur helper to install `pacsea`:
 
     aur-helper -Syyu pacsea-bin
 
-### 2.4 installation
+### 2.4 compositor
 
 use the aur helper to install `mango`:
 
     aur-helper -S mangowm
-
-install packages referring to `pkglist.md`.
-
-use the `uv` tool:
-
-    uv tool install package
-
-install packages referring to `pkglist.md`.
 
 ## 3 preliminary configuration
 
@@ -155,7 +147,7 @@ open mango configuration file:
 
 edit mango configuration file.
 
-### 3.4 reboot
+### 3.5 reboot
 
 reboot the device:
 
@@ -163,7 +155,17 @@ reboot the device:
 
 ## 4 more configuration
 
-### 4.1 environment variables
+### 4.1 packages
+
+install packages referring to `pkglist.md`.
+
+use the `uv` tool:
+
+    uv tool install package
+
+install packages referring to `pkglist.md`.
+
+### 4.2 environment variables
 
 set default text editor:
 
@@ -189,9 +191,9 @@ set starship configuration path:
 
     set -Ux STARSHIP_CONFIG ~/.config/starship/config.toml
 
-### 4.2 alias
+### 4.3 alias
 
-define configuration aliases (i.e. `cmango`):
+define configuration aliases (i.e. _cmango_):
 
     alias alias='command'
 
@@ -207,7 +209,7 @@ save the alias:
 
     funcsave ls
 
-### 4.3 shell
+### 4.4 shell
 
 open shell configuration file:
 
@@ -217,7 +219,7 @@ edit shell configuration file:
 
     starship init fish | source
 
-### 4.4 terminal
+### 4.5 terminal
 
 open terminal configuration file:
 
@@ -225,7 +227,7 @@ open terminal configuration file:
 
 edit terminal configuration file.
 
-### 4.5 prompt
+### 4.6 prompt
 
 create `starship` directory:
 
@@ -237,7 +239,7 @@ open starship configuration file:
 
 edit starship configuration file.
 
-### 4.6 app launcher
+### 4.7 app launcher
 
 create `otter-launcher` and `fsel` directories.
 
@@ -255,15 +257,15 @@ open fsel configuration file:
 
 edit fsel configuration file.
 
-### 4.7 file manager
+### 4.8 file manager
 
 configure file manager:
 
     file-manager
 
-delete unused files if needed (i.e. `~/.bashrc`).
+delete unused files if needed (i.e. _.bashrc_).
 
-### 4.8 browser
+### 4.9 browser
 
 configure browser:
 
