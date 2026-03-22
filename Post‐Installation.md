@@ -74,17 +74,11 @@ Include = /etc/pacman.d/mirrorlist
 Include = /etc/pacman.d/chaotic-mirrorlist
 ```
 
-### 2.3 pacsea
+### 2.3 base
 
-use the aur helper to install `pacsea`:
+use the aur helper to install `pacsea` and `mango`:
 
-    aur-helper -Syyu pacsea-bin
-
-### 2.4 compositor
-
-use the aur helper to install `mango`:
-
-    aur-helper -S mangowm
+    aur-helper -Syyu pacsea-bin mangowm
 
 ## 3 preliminary configuration
 
