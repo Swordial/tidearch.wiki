@@ -133,7 +133,7 @@ enable the swapspace:
 install linux kernel, headers, firmware, boot manager, `pacman` utilities, wifi, bluetooth, audio, display manager, git, text editor, and drivers (i.e. _nvidia-open-dkms_):
 
 ```
-pacstrap -K /mnt base base-devel linux linux-headers linux-zen linux-zen-headers linux-firmware sof-firmware grub efibootmgr pacman-contrib impala dhcpcd bluetui bluez bluez-utils pipewire pipewire-pulse pipewire-alsa pipewire-jack wireplumber wiremix mpd ly fish git nano lua rust go clang ruby nim zig perl r driver driver-utils
+pacstrap -K /mnt base base-devel linux linux-headers linux-zen linux-zen-headers linux-firmware sof-firmware grub efibootmgr pacman-contrib reflector impala dhcpcd bluetui bluez bluez-utils pipewire pipewire-pulse pipewire-alsa pipewire-jack wireplumber wiremix mpd ly fish git nano lua rust go clang ruby nim zig perl r driver driver-utils
 ```
 
 ## 6 configure system
