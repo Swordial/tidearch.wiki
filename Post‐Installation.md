@@ -76,9 +76,13 @@ Include = /etc/pacman.d/chaotic-mirrorlist
 
 ### 2.3 base
 
-use the aur helper to install `pacsea` and `mango`:
+use aur helper to install `pacsea` and `mango`:
 
     aur-helper -Syyu pacsea-bin mangowm
+
+use `pacman` package manager to install nerd font (i.e. _otf-geist-mono-nerd_):
+
+    sudo pacman -S font
 
 ## 3 preliminary configuration
 
